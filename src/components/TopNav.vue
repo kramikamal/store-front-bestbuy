@@ -2,7 +2,8 @@
   <nav>
     <div class="logo">
       <a href="/">
-        <img src="/algonquin-pet-store.png" alt="Algonquin Pet Store Logo">
+        <img src="/store-logo.svg" alt="Store logo">
+        <span class="store-name">Best Buy Demo Store</span>
       </a>
     </div>
     <button class="hamburger" @click="toggleNav">
@@ -40,7 +41,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #3c673cd7;
+  background-color: #0a2a66;
   color: #fff;
   padding-top: 0.5rem;
   padding-left: 1rem;
@@ -55,6 +56,19 @@ nav {
 nav img {
   width: 60px;
   height: auto;
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.store-name {
+  font-size: 1.5rem;
+  font-weight: bold;
 }
 
 .nav-links {
